@@ -1,0 +1,8 @@
+{
+  "name": "EcoCycle AI - Smart E-Waste Manager",
+  "description": "An AI-powered application for identifying electronic waste, finding certified recycling centers, and validating secure disposal to promote environmental sustainability.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
